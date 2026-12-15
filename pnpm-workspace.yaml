@@ -7,7 +7,7 @@ allowBuilds:
   cypress: true
   esbuild: true
   unrs-resolver: true
-  # sass only uses it for --watch, the build does not need it.
+  # Jest only uses it for --watch, and its script does nothing unless a source build is requested.
   "@parcel/watcher": false
 
 # Reject package versions published less than 14 days ago (14 * 24 * 60 = 20160 minutes).
